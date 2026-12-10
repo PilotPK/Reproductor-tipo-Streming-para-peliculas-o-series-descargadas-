@@ -1,1 +1,1 @@
-# Reproductor-tipo-Streming-para-peliculas-o-series-descargadas-
+# Reproductor-tipo-Streming-para-peliculas-o-series-descargadas- para linux y windows 
